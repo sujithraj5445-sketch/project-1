@@ -1,0 +1,6 @@
+{
+    "github.copilot.nextEditSuggestions.fixes": false,
+    "editor.inlineSuggest.edits.showCollapsed": true,
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "editor.inlineSuggest.edits.allowCodeShifting": "never"
+}
